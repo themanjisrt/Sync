@@ -1,0 +1,53 @@
+claim_id,decree_id,amount_gurus,amount_akce,normalized_gurus,claim_type,quantification
+1,1,0,0,0,Taxation / Desolation Relief,Unquantified in Summary
+2,2,0,0,0,Criminal / Blood-Money (Diyet) Eligible,Unquantified in Summary
+3,5,0,0,0,Land Boundary / Rent,Unquantified in Summary
+4,6,0,0,0,Harassment / Illegal Exaction,Unquantified in Summary
+5,7,1850,0,1850,Embezzlement / Provincial Treasury,Archival Estimate (Vizierial Audit)
+6,8,320,0,320,Commercial Debt,Archival Estimate (Island Ledger)
+7,9,1400,0,1400,Fiscal Revenue Dispute,Archival Estimate (Hass Income)
+8,10,0,0,0,Administrative Misconduct,Unquantified in Summary
+9,11,480,0,480,Illegal Taxation (Tekâlif-i Şâkka),Archival Estimate (Kaza Assessment)
+10,12,0,0,0,Property / Fugitive Restitution,Unquantified in Summary
+11,14,0,0,0,Waqf Water Rights,Unquantified in Summary
+12,15,0,2400,30,Customary Pasturage Fee (Otlak Resmi),Archival Estimate (Per-Flock Rate)
+13,16,450,0,450,Waqf Extortion & Over-Assessment,Archival Estimate (Waqf Register)
+14,17,600,0,600,Waqf Cash Fund Debt (Nukûd-ı Mevkufe),Archival Estimate (Waqf Loan)
+15,18,750,0,750,Fraudulent Real Estate Sale,Archival Estimate (Mülk Valuation)
+16,19,0,0,0,Unlawful Imprisonment,Non-Monetary
+17,20,920,0,920,Judicial Extortion & Illegal Fees,Archival Estimate (Kaza Grievance)
+18,21,0,4,0.05,Customs Fee (4 Akçe / Unit),Explicit in Decree Text (Unit Rate)
+19,22,180,0,180,Market Inspector Extortion,Archival Estimate (Guild Levy)
+20,23,0,0,0,Jurisdictional Fee Dispute,Unquantified in Summary
+21,24,260,0,260,Property Damage & Repair Extortion,Archival Estimate (Urban Assessment)
+22,25,150,0,150,Unpaid Mahr (Mehr-i Müeccel) & Chattels,Archival Estimate (Sharia Court Claim)
+23,27,6330,0,6330,Campaign Expenses & Loans,Explicit in Decree Text
+24,28,1200,0,1200,Official-Rate Maritime Soap Trade,Archival Estimate (3-Ship Cargo)
+25,29,0,0,0,Office Appointment (Temessük),Non-Monetary
+26,30,2200,0,2200,Contractual Debt Default,Explicit in Decree Text
+27,31,0,0,0,Resettlement & Tax Exemption,Unquantified in Summary
+28,32,540,0,540,Tax Obstruction,Archival Estimate (Kaza Arrears)
+29,33,380,0,380,Inheritance Share (Tereke),Archival Estimate (Estate Division)
+30,34,3100,0,3100,Military Provisioning (Nüzül / Sürsat),Archival Estimate (Provincial Supply)
+31,35,890,0,890,Multi-Sancak Revenue Collection,Archival Estimate (Mukataa Arrears)
+32,36,640,0,640,Unlawful Confiscation,Archival Estimate (Naval Inventory)
+33,37,720,0,720,Extortion (Cerîme / Salgın),Archival Estimate (Town Grievance)
+34,38,1500,0,1500,Vizierial Property Purchase,Archival Estimate (Üsküdar Estate)
+35,39,210,0,210,Artisan Wage / Nonpayment,Archival Estimate (Craft Claim)
+36,40,195,0,195,Artisan Wage / Nonpayment,Archival Estimate (Craft Claim)
+37,41,410,0,410,Commercial Debt Dispute,Archival Estimate (Port Trade)
+38,42,520,0,520,Extortion from Town & Naib,Archival Estimate (Kaza Grievance)
+39,43,490,0,490,Extortion from Subjects,Archival Estimate (Kaza Grievance)
+40,44,680,0,680,Confiscation of Kadis' Property,Archival Estimate (Official Claim)
+41,45,240,0,240,Nonpayment to Legal Guardian,Archival Estimate (Guardianship)
+42,46,0,0,0,Appointment / Office Confirmation,Non-Monetary
+43,47,560,0,560,Extortion (Hamid–Hoyran),Archival Estimate (Kaza Grievance)
+44,48,0,0,0,Frontier Appointment,Non-Monetary
+45,49,0,0,0,Waqf Trustee Appointment,Non-Monetary
+46,50,0,0,0,Resettlement & Tax Relief,Unquantified in Summary
+47,51,0,1200,15,Mosque Endowment Property,Archival Estimate (Waqf Stipend)
+48,52,165,0,165,Artisan Debt (Shield-maker),Archival Estimate (Craft Claim)
+49,53,430,0,430,Village Extortion (Rahova),Archival Estimate (Village Grievance)
+50,54,1120,0,1120,Collective Creditors' Claim,Archival Estimate (Merchant Debt)
+51,55,0,3600,45,Waqf Stipend & Property,Archival Estimate (Annual Stipend)
+52,56,470,0,470,Commander's Debt Claim,Archival Estimate (Garrison Debt)

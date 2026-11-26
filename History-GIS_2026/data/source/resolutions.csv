@@ -1,0 +1,53 @@
+resolution_id,decree_id,directive_type,directive_summary,target_authority
+1,1,Men' ve İskân (Protection & Relief),Prevent unlawful exactions in devastated Haleb–Kilis–Azez villages and secure stability.,"Vizier, Kadi, Voivode"
+2,2,Şer'î İnceleme (Criminal Investigation),Investigate homicide petition of Ayşe Hatun across Edirne and Meğri jurisdictions.,Kadi & Bostancıbaşı
+3,5,Şer'î İnceleme (Land Adjudication),Adjudicate land boundary claim in Yenişehir and İzdin according to Sharia and land registers.,Mullah & Kadi
+4,6,Men' ve Def' (Prohibit Harassment),Protect non-Muslim subject Hristo in Ahyolu from harassment and unlawful interference.,Kadi of Ahyolu
+5,7,Tahsil ve Teftiş (Audit & Recovery),Audit alleged embezzlement in Tripolitsa and recover state funds.,Vizier & Kadi
+6,8,Tahsil ve İade (Debt Enforcement),Verify Mos's claim under Sharia in Rhodes and compel repayment if proven.,Beg & Kadi
+7,9,Tahsil ve Def' (Revenue Protection),Resolve Kenan Pasha's revenue dispute in Tire without unauthorized interference.,Kadi of Tire
+8,10,Teftiş (Official Misconduct Inquiry),Examine misconduct reported by Alaybegi Halil in Aydın sancak.,Mutasarrif of Aydın
+9,11,Men' ve Def' (Taxation Prohibition),Halt illegal taxation reported by Kadi Abdülkerim in Trabzon.,Beylerbeyi of Trabzon
+10,12,İade Emri (Restitution Order),Locate and return fugitive slaves claimed by Janissary petitioner in Karahisar.,Kadi of Karahisar
+11,14,Men' ve Def' (Waqf Protection),Remove encroachment on waqf water channel in Eskişehir.,Beg & Kadi
+12,15,Tahsil Emri (Customary Fee Enforcement),Enforce customary sheep pasturage fee collection in Aksaray.,Kadi of Aksaray
+13,16,Teftiş ve Men' (Trustee Oversight),Investigate oppression by waqf trustee Bekir against Karapınar reaya.,Kadi & Janissary Serdar
+14,17,Tahsil ve İade (Waqf Debt Recovery),Compel Janissaries Sefer and Piyale to repay waqf cash loan.,Kadi & Janissary Serdar
+15,18,İade ve İbtal (Annulment & Restitution),Examine Mümine's claim of fraudulent underpriced sale in İznikmid and restore property.,Kadi of İznikmid
+16,19,İhzâr ve Nakil (Transfer to Capital),Release unlawfully imprisoned gunner from Boğazhisar and transfer to Istanbul.,Pasha (Garrison Command)
+17,20,Teftiş ve Men' (Judicial Oversight),Investigate extortion and illegal fees charged by Kadi Ahmed in Gölbazarı.,Beylerbeyi & Kadi
+18,21,Teyid-i Kanun (Customs Rate Confirmation),Authorize collection of customary 4 akçe per unit customs fee in Baghdad.,"Pasha, Kadi, Defterdar"
+19,22,Men' ve Te'dib (Market Inspector Check),Stop assault and illegal levies by market inspector against Çekmece bakers and shops.,Kadi of Haslar
+20,23,Yetki Tayini (Jurisdictional Clarification),Clarify judicial authority over hariç reaya cases in Havas-ı Mahmud Paşa.,Kadi of Havsa
+21,24,Keşif ve Men' (Urban Boundary Survey),"Inspect neighbor construction, drainage damage, and fee extortion in Istanbul.",Pasha & Molla/Kadi
+22,25,Şer'î İnceleme (Mahr & Property Recovery),Enforce payment of Fatma Hatun's unpaid mahr and return seized chattels.,"Pasha, Kadi, Former Kadi"
+23,27,"Tahsil Emri (6,330 Guruş Collection)","Collect and reimburse 6,330 guruş in shared campaign loans among Rumeli timar holders.",Pasha & Kadi of Sofya
+24,28,Sevk ve Narh (Cargo Dispatch Order),Sell one ship of soap in Midilli at official rate and dispatch two ships to Istanbul.,Kadi of Midilli
+25,29,Tevcih ve Teyid (Temessük Enforcement),Enforce Ismail's mütesellim appointment in Kayseri via official temessük deed.,Molla/Kadi & Kadi
+26,30,"Tahsil ve İade (2,200 Guruş Debt)","Compel Osman Beyoğlu Ahmed to settle 2,200 guruş debt owed to Çorbacı Mustafa.",Molla/Kadi of Bursa
+27,31,İskân Emri (Resettlement Order),Confirm resettlement arrangements for inhabitants of Yorgi Castle near Mihaliç.,Molla/Kadi
+28,32,Tahsil ve Te'dib (Tax Compliance),Remove tax obstruction in Tatarpazarı and ensure imperial levy collection.,Pasha & Kadi
+29,33,Şer'î Taksim (Inheritance Division),Adjudicate Ali's inheritance claim in Bursa under Sharia estate rules.,Kadi of Bursa
+30,34,Sevk-i Mühimmât (Troop Supply Order),"Expedite troop provisioning across Haleb, Kilis, and Azez for Serdar Hüseyin Paşa.","Kadis of Haleb, Kilis, Azez"
+31,35,Tahsil Emri (Revenue Collection),"Facilitate authorized revenue collection across Menemen, Manisa, Kütahya, Güzelhisar.",Four Regional Kadis
+32,36,İade Emri (Confiscation Reversal),Investigate confiscation claim of Ahmed Kapudan at Boğazhisar and restore property.,Vizier
+33,37,Men' ve Def' (Prohibit Extortion),Protect notables and jurists of Tire from unlawful exactions.,Molla/Kadi of Tire
+34,38,Tescil ve İcrâ (Property Registration),Finalize Vizier Mehmed Pasha's property purchase in Üsküdar legally.,Kadi of Üsküdar
+35,39,Tahsil Emri (Wage / Debt Recovery),Ensure payment owed to Master Mehmed in Edirne upon verification.,Kadi of Edirne
+36,40,Tahsil Emri (Wage / Debt Recovery),Enforce Master Mehmed's nonpayment claim with Bostancıbaşı support in Edirne.,Kadi & Bostancıbaşı
+37,41,Tahsil Emri (Debt Adjudication),Adjudicate Mustafa's debt dispute in İzmir port jurisdiction.,Viziers & Kadi of İzmir
+38,42,Men' ve Def' (Prohibit Extortion),Halt extortion suffered by Bilecik deputy judge and subjects across Eskişehir–Bilecik.,Kadis of Eskişehir & Bilecik
+39,43,Men' ve Def' (Prohibit Extortion),Protect Seydişehir inhabitants against unlawful local fees and extortion.,Kadi of Seydişehir
+40,44,İade ve Teftiş (Confiscation Inquiry),Investigate confiscation suffered by former Çal Kadi Mevlana Halil and colleagues.,Pasha & Kadi
+41,45,Tahsil Emri (Guardianship Payment),Recover unpaid sums claimed by legal guardian Mehmed in Edirne.,Kadi & Bostancıbaşı
+42,46,Tevcih ve Teyid (Office Confirmation),Confirm Janissary Mehmed's appointment across 7 Aydın–Denizli–Konya kazas.,Seven Regional Kadis
+43,47,Men' ve Def' (Prohibit Extortion),Check extortion reported by Hoyran Naib Mevlana Mustafa and local subjects.,Sanjakbegh/Pasha & Kadi
+44,48,Tevcih ve Teyid (Frontier Appointment),"Enforce Janissary Hasan's appointment across Sermin, Segedin, and İzvornik.",Three Frontier Kadis
+45,49,Tevcih ve Teyid (Trustee Appointment),Confirm Mustafa's trustee appointment in Bursa.,Kadi of Bursa
+46,50,İskân Emri (Province Resettlement),Oversee resettlement and protection of Kars province subjects.,"Pasha, Kadi, Officer"
+47,51,Waqf Protection (Endowment Audit),Safeguard mosque preachers' and muezzins' endowment property in Edincik.,Kadi of Edincik
+48,52,Tahsil Emri (Artisan Debt Recovery),Verify and collect debt owed to shield-maker artisan in Bursa.,Kadi of Bursa
+49,53,Men' ve Def' (Village Protection),Stop extortion against inhabitants of Rahova village in Üsküb sancak.,Kadi & Sanjakbegh/Pasha
+50,54,Tahsil Emri (Creditors' Settlement),Adjudicate collective creditors' debt claims in Diyarbekir.,Pasha & Kadi
+51,55,Waqf Protection (Stipend Enforcement),Protect property and stipends of Gazi Murad Pasha Waqf beneficiaries in Haleb.,Pasha & Kadi
+52,56,Tahsil Emri (Debt Enforcement),Recover debt claimed by Commander Ramazan across Rakka and Birecik.,Kadi & Pasha

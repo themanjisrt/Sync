@@ -1,0 +1,53 @@
+defendant_id,decree_id,defendant_name,defendant_category,defendant_status
+1,1,Regional Tax Collectors & Irregular Troops,Fiscal & Tax Agents,Fiscal / Waqf
+2,2,Unidentified Assailants (Edirne–Meğri Road),Private / Criminal Suspects,Private / Civilian
+3,5,Local Encroachers (Yenişehir–İzdin),Private / Landholders,Private / Civilian
+4,6,Local Officials & Harbor Patrol (Ahyolu),Provincial / Local Officials,Provincial Admin
+5,7,Provincial Revenue Sub-Agent (Tripolitsa),Fiscal & Tax Agents,Fiscal / Waqf
+6,8,Defaulting Debtor (Rhodes),Private / Debtors,Private / Civilian
+7,9,Tımar & Revenue Interferers (Tire),Fiscal & Tax Agents,Fiscal / Waqf
+8,10,Subordinate Sancak Retainers (Aydın),Military / Armed Retainers,Military / Armed
+9,11,Provincial Governor's Tax Agents (Trabzon),Provincial / Local Officials,Provincial Admin
+10,12,Harboring Parties of Fugitive Slaves,Private / Civilian,Private / Civilian
+11,14,Millers / Neighboring Cultivators (Eskişehir),Private / Landholders,Private / Civilian
+12,15,External Nomadic & Non-Local Herders,Private / Pastoralists,Private / Civilian
+13,16,Waqf Trustee (Mütevelli) Bekir,Waqf & Fiscal Trustees,Fiscal / Waqf
+14,17,Janissaries Sefer and Piyale,Military / Janissaries,Military / Armed
+15,18,Legal Attorney (Vekil) & Property Buyer,Private / Legal Agents,Private / Civilian
+16,19,Boğazhisar Castle Warden (Dizdar),Military / Garrison Officers,Military / Armed
+17,20,Kadi Ahmed (Gölbazarı),Judicial / Kadi & Naib,Judicial / Kadi
+18,21,Interfering Merchants & Local Tax Brokers,Fiscal & Tax Agents,Fiscal / Waqf
+19,22,Market Inspector (Bazar Başı),Municipal / Market Officials,Municipal / Guild
+20,23,Rival Jurisdiction Magistrates (Hariç Reaya),Judicial / Kadi & Naib,Judicial / Kadi
+21,24,Adjacent Property Owner (İstanbul),Private / Urban Neighbors,Private / Civilian
+22,25,Ex-Husband (Boğazhisar / Çanakkale),Private / Family Debtors,Private / Civilian
+23,27,Defaulting Züamâ & Tımar Holders (Rumeli),Military / Timar Holders,Military / Armed
+24,28,Local Speculators & Port Officials (Midilli),Municipal / Market Officials,Municipal / Guild
+25,29,Rival Mütesellim Claimants (Kayseri),Provincial / Local Officials,Provincial Admin
+26,30,Osman Beyoğlu Ahmed (Yenişehir / Bursa),Private / Debtors,Private / Civilian
+27,31,Unauthorized Settlers & Tax Assessors,Provincial / Local Officials,Provincial Admin
+28,32,Local Tax Obstructors (Tatarpazarı),Fiscal & Tax Agents,Fiscal / Waqf
+29,33,Co-Heirs Withholding Estate Share (Bursa),Private / Family Debtors,Private / Civilian
+30,34,Delayed Provincial Provisioners (Haleb),Provincial / Local Officials,Provincial Admin
+31,35,Local Revenue Withholders (Aegean Sancaks),Fiscal & Tax Agents,Fiscal / Waqf
+32,36,Port & Customs Confiscators (Boğazhisar),Military / Naval & Port,Military / Armed
+33,37,Local Armed Retainers / Ehli Örf (Tire),Provincial / Local Officials,Provincial Admin
+34,38,Disputing Property Vendors (Üsküdar),Private / Urban Sellers,Private / Civilian
+35,39,Defaulting Contractor / Employer (Edirne),Private / Debtors,Private / Civilian
+36,40,Defaulting Paymaster / Debtors (Edirne),Private / Debtors,Private / Civilian
+37,41,Commercial Debtor (İzmir),Private / Debtors,Private / Civilian
+38,42,Unlawful Levy Collectors / Ehli Örf (Bilecik),Provincial / Local Officials,Provincial Admin
+39,43,Corrupt District Administrators (Seydişehir),Provincial / Local Officials,Provincial Admin
+40,44,Confiscating Local Commanders (Çal / Kütahya),Military / Armed Retainers,Military / Armed
+41,45,Withholding Estate Guardians (Edirne),Private / Debtors,Private / Civilian
+42,46,Rival Office Claimants (Aydın–Konya),Military / Janissaries,Military / Armed
+43,47,Extortionate Sancak Officials (Hamid–Hoyran),Provincial / Local Officials,Provincial Admin
+44,48,Disputing Frontier Garrison Officers,Military / Garrison Officers,Military / Armed
+45,49,Competing Waqf Trustees (Bursa),Waqf & Fiscal Trustees,Fiscal / Waqf
+46,50,Irregular Levies & Frontier Raiders (Kars),Provincial / Local Officials,Provincial Admin
+47,51,Encroaching Neighbors on Waqf Land (Edincik),Private / Landholders,Private / Civilian
+48,52,Defaulting Guild/Military Buyers (Bursa),Private / Debtors,Private / Civilian
+49,53,Illegal Tax & Corvée Exactors (Üsküb),Provincial / Local Officials,Provincial Admin
+50,54,Insolvent Merchant / Official Debtor (Diyarbekir),Private / Debtors,Private / Civilian
+51,55,Usurpers of Waqf Real Estate (Haleb),Waqf & Fiscal Trustees,Fiscal / Waqf
+52,56,Defaulting Sub-Commanders (Rakka–Birecik),Military / Garrison Officers,Military / Armed

@@ -1,0 +1,54 @@
+hier_id,decree_id,eyalet,sancak,kaza,karye_or_nefs
+1,1,Haleb Eyaleti,Haleb / Kilis / Azez,Haleb & Kilis,"Nefs-i Haleb, Kilis, Azez"
+2,2,Rumeli Eyaleti,Paşa / Çirmen,Edirne & Meğri,"Mahruse-i Edirne, Meğri"
+3,5,Rumeli Eyaleti,Tırhala / Eğriboz,Yenişehir-i Fenar & İzdin,"Yenişehir, İzdin"
+4,6,Rumeli Eyaleti,Silistre,Ahyolu,Nefs-i Ahyolu
+5,7,Mora / Rumeli Eyaleti,Mora,Tripoliçe,Nefs-i Tripoliçe
+6,8,Cezayir-i Bahr-i Sefid,Rodos,Rodos,Cezire-i Rodos
+7,9,Anadolu Eyaleti,Aydın,Tire,Nefs-i Tire
+8,10,Anadolu Eyaleti,Aydın,Güzelhisar-ı Aydın,Nefs-i Aydın
+9,11,Trabzon Eyaleti,Trabzon,Trabzon,Nefs-i Trabzon
+10,12,Anadolu Eyaleti,Karahisar-ı Sahib,Karahisar,Nefs-i Karahisar
+11,14,Anadolu Eyaleti,Sultanönü,Eskişehir,Nefs-i Eskişehir
+12,15,Karaman Eyaleti,Aksaray,Aksaray,Nefs-i Aksaray
+13,16,Karaman Eyaleti,Konya,Karapınar (Sultaniye),Karapınar Evkafı
+14,17,Karaman Eyaleti,Konya,Karapınar (Sultaniye),Karapınar
+15,18,Anadolu Eyaleti,Kocaeli,İznikmid,Nefs-i İznikmid
+16,19,Cezayir-i Bahr-i Sefid,Biga / Gelibolu,Boğazhisar,Kale-i Boğazhisar
+17,20,Anadolu Eyaleti,Hüdavendigar / Kütahya,Gölbazarı,Nefs-i Gölbazarı
+18,21,Bağdad Eyaleti,Bağdad (Paşa Sancağı),Bağdad,Mahrusa-i Bağdad
+19,22,İstanbul / Haslar,Haslar,Çekmece,Çekmece Çarşısı
+20,23,Rumeli Eyaleti,Edirne / Paşa,Havas-ı Mahmud Paşa,Nefs-i Havsa
+21,24,İstanbul / Haslar,Dersaadet,Mahrusa-i İstanbul,Asitane-i Saadet
+22,25,Cezayir-i Bahr-i Sefid,Biga / Gelibolu,Boğazhisar,Boğazhisar
+23,27,Rumeli Eyaleti,Sofya (Paşa Sancağı),Sofya,Nefs-i Sofya
+24,28,Cezayir-i Bahr-i Sefid,Midilli,Midilli,Cezire-i Midilli
+25,29,Karaman Eyaleti,Kayseri,Kayseri,Nefs-i Kayseri
+26,30,Anadolu Eyaleti,Hüdavendigar,Bursa,Nefs-i Bursa
+27,31,Anadolu Eyaleti,Hüdavendigar,Mihaliç,Yorgi Kalesi
+28,32,Rumeli Eyaleti,Paşa / Filibe,Tatarpazarı,Nefs-i Tatarpazarı
+29,33,Anadolu Eyaleti,Hüdavendigar,Bursa,Nefs-i Bursa
+30,34,Haleb Eyaleti,Haleb / Kilis / Azez,"Haleb, Kilis, Azez",Nefs-i Haleb
+31,35,Anadolu Eyaleti,Saruhan / Kütahya / Aydın,"Menemen, Manisa, Kütahya, Güzelhisar",Multi-Kaza Circuit
+32,36,Cezayir-i Bahr-i Sefid,Biga / Gelibolu,Boğazhisar,Boğazhisar İskelesi
+33,37,Anadolu Eyaleti,Aydın,Tire,Nefs-i Tire
+34,38,İstanbul / Haslar,Üsküdar,Üsküdar,Nefs-i Üsküdar
+35,39,Rumeli Eyaleti,Paşa,Edirne,Mahruse-i Edirne
+36,40,Rumeli Eyaleti,Paşa,Edirne,Mahruse-i Edirne
+37,41,Anadolu Eyaleti,Suğla / İzmir,İzmir,Nefs-i İzmir
+38,42,Anadolu Eyaleti,Sultanönü / Hüdavendigar,Eskişehir & Bilecik,Bilecik & Eskişehir
+39,43,Karaman Eyaleti,Konya,Seydişehir,Nefs-i Seydişehir
+40,44,Anadolu Eyaleti,Kütahya,Çal & Kütahya,"Çal, Kütahya"
+41,45,Rumeli Eyaleti,Paşa,Edirne,Mahruse-i Edirne
+42,46,Anadolu Eyaleti,Aydın & Hamid & Konya,"Sultanhisar, Bozdoğan, Beyşehir…",7 Connected Settlements
+43,47,Anadolu Eyaleti,Hamid,Isparta & Hoyran,"Nefs-i Hamid, Hoyran"
+44,48,Budin & Bosna Eyaletleri,Sirem / Segedin / İzvornik,"Sermin, Segedin, İzvornik",Danube–Drina Garrisons
+45,49,Anadolu Eyaleti,Hüdavendigar,Bursa,Nefs-i Bursa
+46,50,Kars / Erzurum Eyaleti,Kars,Kars,Nefs-i Kars
+47,51,Anadolu Eyaleti,Hüdavendigar,Edincik,Nefs-i Edincik
+48,52,Anadolu Eyaleti,Hüdavendigar,Bursa,Nefs-i Bursa
+49,53,Rumeli Eyaleti,Üsküb,Üsküb,Karye-i Rahova
+50,54,Diyarbekir Eyaleti,Amid (Diyarbekir),Diyarbekir,Nefs-i Diyarbekir
+51,55,Haleb Eyaleti,Haleb,Haleb,Gazi Murad Pasha Waqf
+52,56,Rakka / Haleb Eyaleti,Rakka & Birecik,Rakka & Birecik,Euphrates Crossing
+53,57,Rumeli Eyaleti,Paşa Sancağı,Pirlepe ve Kalkandelen,Kaza-i Pirlepe
